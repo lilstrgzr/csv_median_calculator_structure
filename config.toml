@@ -1,0 +1,9 @@
+[main]
+# Directory with input CSV files
+input = "./examples/input"
+
+# Directory for output CSV
+output = "./examples/output"
+
+# Only files containing these substrings will be processed
+filename_mask = ["level", "trade"]
